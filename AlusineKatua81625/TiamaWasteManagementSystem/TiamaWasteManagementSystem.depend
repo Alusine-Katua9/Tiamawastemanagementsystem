@@ -1,0 +1,60 @@
+# depslib dependency file v1.0
+1779796756 source:c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\job.cpp
+	"Job.h"
+
+1779796755 c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\job.h
+	<iostream>
+	<string>
+
+1779540191 source:c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\report.cpp
+	"Report.h"
+
+1779540212 c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\report.h
+	<iostream>
+
+1779796755 source:c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\user.cpp
+	"User.h"
+
+1779796755 c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\user.h
+	<iostream>
+	<string>
+
+1779540196 source:c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\wastemanagementsystem.cpp
+	"WasteManagementSystem.h"
+	"Report.h"
+
+1779540218 c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\wastemanagementsystem.h
+	<vector>
+	"Worker.h"
+	"Job.h"
+
+1779796756 c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\worker.h
+	"User.h"
+
+1779796756 source:c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\worker.cpp
+	"Worker.h"
+
+1779798339 source:c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\main.cpp
+	<iostream>
+	"Admin.h"
+	"Worker.h"
+	"Client.h"
+
+1779796756 source:c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\admin.cpp
+	"Admin.h"
+
+1779796755 c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\admin.h
+	"Dispatcher.h"
+
+1779796755 source:c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\client.cpp
+	"Client.h"
+
+1779796755 c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\client.h
+	"User.h"
+
+1779796755 source:c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\dispatcher.cpp
+	"Dispatcher.h"
+
+1779796755 c:\users\sk\desktop\alusinekatua81625\tiamawastemanagementsystem\dispatcher.h
+	"Job.h"
+
